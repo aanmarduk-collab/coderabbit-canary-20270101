@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<ruleset name="Canary">
+  <description>Canary milik sendiri</description>
+  <autoload>./canary-autoload.php</autoload>
+  <rule ref="PSR12"/>
+</ruleset>
